@@ -1,6 +1,6 @@
 cask "networkmonitor" do
-  version "1.32.0"
-  sha256 "e8294dfcd9bd6c5e0e1d9e21c9cc754a396d3388b0fbec4dd9ecf4a5b5bf9973"
+  version "1.33.0"
+  sha256 "a9d9a97928aa9543e873a61c056ec70b60151d302303e9d079539b285cbc5096"
 
   url "https://github.com/kevinabouhanna/NetworkMonitor/releases/download/v#{version}/NetworkMonitor.dmg"
   name "NetworkMonitor"
